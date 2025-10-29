@@ -1,0 +1,388 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.card-azulito{
+    width: 100%;
+    height: 100vh;
+    background-color: #DCEEF8;
+    position: relative; 
+}
+.card-blanca{
+    width: 100%;
+    height: 65vh;
+    background-color: #ffffff;
+    position: relative; 
+}
+.card-azulote{
+    width: 100%;
+    height: 70vh;
+    background-color: #5F5FB3;
+    position: relative; 
+}
+.card-azuloteplus{
+    width: 100%;
+    height: 40vh;
+    background-color: #3C3EAF;
+    position: relative; 
+}
+
+.HEUBOWL{
+    position: absolute; 
+    top: 30px;
+    left: 80px; 
+    width: 220px; 
+}
+
+.menu {
+    position: absolute;
+    top: 35px;
+    right: 250px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn-menu {
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.RICE{
+    position: absolute;
+    top: 200px;
+    left: 80px;
+    height: auto;
+    width: 650px;
+}
+.hien_boul{
+    position: absolute;
+    top: 980px; 
+    left: 800PX;
+    height: auto;
+    width: 350px;
+}
+
+
+.SUB{
+    position: absolute;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #343030;
+}
+.SUB-BOWL{
+    top: 445px; 
+    left: 600px; 
+    font-size: 30px;
+}
+.SUB-WHAT{
+    top: 750px; 
+    left: 700PX;
+    font-size: 24px;
+}
+.SUB-ABOUT{
+    top: 950px; 
+    left: 800PX;
+    font-size: 24px;
+}
+.SUB-OUR_MENU{
+    top: 1450px; 
+    left: 700PX;
+    font-size: 36px;
+    color: #ffffff;
+}
+.SUB-ONLY{
+    top: 1920px; 
+    left: 280PX;
+    font-size: 22px;
+    color: #ffffff;
+}
+.SUB-HAPPY{
+    font: 1em sans-serif;
+    top: 2100px; 
+    right: 350PX;
+    font-size: 50px;
+    color: #202020;
+    width: 300px;
+    text-align: center;
+}
+.SUB-READY{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 32px;
+    color: #ffffff;
+    top: 2630px; 
+    left: 200PX;
+    letter-spacing: 3px;
+}
+.ONLY-1{
+    top: 1920px; 
+    left: 280PX;
+    text-align: center;
+}
+.ONLY-2{
+    top: 1920px; 
+    left: 735PX;
+    text-align: center;
+}
+.ONLY-3{
+    top: 1920px; 
+    left: 1200PX;
+    text-align: center;
+}
+
+
+
+
+.ensalada{
+    position: absolute;
+    top: 150px; 
+    right: 150px; 
+    height: 580px;
+}
+.ensalada2{
+    position: absolute;
+    top: 850px; 
+    left: 150px; 
+    height: 550px;
+}
+.ensalada3{
+    position: absolute;
+    top: 1650px; 
+    left: 200px; 
+    height: 250px;
+}
+.ensalada4{
+    position: absolute;
+    top: 1610px; 
+    left: 650px; 
+    height: 300px;
+}
+.ensalada5{
+    position: absolute;
+    top: 1650px; 
+    left: 1100px; 
+    height: 250px;
+}
+.ensa-52{
+    position: absolute;
+    top: 2560px;
+    left: 1340px;
+    height: 300px; 
+}
+.ensalada6{
+    position: absolute;
+    top: 2000px; 
+    height: 500px;
+}
+.hombre1{
+    position: absolute;
+    height: 40px;
+    top: 2360px; 
+    left: 530PX;
+    border-radius: 5px;
+}
+
+
+.texto{
+    position: absolute;  
+    width: 550px; 
+}
+.texto-1{
+    top: 500px;
+    left: 180px;
+    width: 550px; 
+}
+.texto-2{
+    top: 1090px;
+    left: 800px;
+    width: 550px; 
+}
+.texto-3{
+    top: 1540px; 
+    left: 570PX;
+    width: 400px; 
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+}
+.texto-4{
+    top: 2240px; 
+    left: 900PX;
+    width: 400px; 
+    font-size: 14px;
+    color: #000000;
+}
+.texto-5{
+    top: 2150px; 
+    left: 350PX;
+    width: 300px; 
+    font-size: 14px;
+    color: #1e1d1d;
+    text-align: center;
+}
+.texto-6{
+    top: 2350px; 
+    left: 600PX;
+    font-size: 24px;
+    color: #2b0fc9;
+}
+.texto-7{
+    top: 2377px; 
+    left: 600PX;
+    font-size: 20px;
+    color: #14dad3;
+}
+
+.HEADING{
+    font-size: 14px;
+    color: #ffffff; 
+    text-align: center;
+}
+.HEADING-1{
+    top: 1890px; 
+    left: 65PX;
+}
+.HEADING-2{
+    top: 1890px; 
+    left: 515PX;
+}
+.HEADING-3{
+    top: 1890px; 
+    left: 960PX;
+}
+.btn{
+    position: absolute;
+    font-size: 16px; 
+    color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 10px 20px;
+    border-radius: none;
+}
+.btn-view{
+    top: 600px;
+    left: 180px;
+    background:rgb(163, 27, 27);
+}
+.btn-couting{
+top: 825px; 
+left: 700PX;
+background:#5F5FB3;
+}
+.btn-couting2{
+        background:rgb(163, 27, 27);
+    top: 1250px; 
+    left: 800PX;
+}
+
+.email{
+    position: absolute;
+    top: 2650px;
+    left: 700px;
+    height: 75px;
+    width: 600px;
+    font-size: 32px;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.card {
+    position: static; 
+}
+
+/* Footer */
+.footer {
+    background-color: #f5f5f5;
+    padding: 80px 20px 40px;
+    position: relative;
+}
+
+.footer-pepper {
+    position: absolute;
+    width: 120px;
+    height: auto;
+    top: 20px;
+    left: 40px;
+    transform: rotate(-25deg);
+    opacity: 0.8;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 80px;
+    padding-bottom: 50px;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+.footer-email {
+    flex: 1.2;
+}
+
+.footer-email-text {
+    color: #666;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 18px;
+}
+
+.footer-link {
+    color: #888;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: #6b5ce7;
+}
+
+.footer-divider {
+    max-width: 1400px;
+    margin: 0 auto;
+    height: 1px;
+    background-color: #ddd;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+.footer-copyright {
+    color: #999;
+    font-size: 14px;
+}
+
+.footer-bottom-links {
+    display: flex;
+    gap: 30px;
+}
+
+.footer-bottom-link {
+    color: #999;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-bottom-link:hover {
+    color: #6b5ce7;
+}
